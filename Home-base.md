@@ -1,0 +1,24 @@
+# Update 1 - Assembly
+
+I wasn't really sure how much of an undertaking the foundry-fe2 project would be, and after a couple of weeks I'm happy to say that it is...doable.  Partially done, even!  The question of "How much left to go" is a complicated one - as the Archon Empire learned, perfection is not the healthiest goal to strive for so I'm trying to create something that allows for core playability with as much automation as is easily feasible.  Which is to say, comprehensive character sheets and the ability to run core combat and out-of-combat challenges.  Many modifiers will have to be applied manually, but once you set the modifiers the system should take care of the math and provide easy-to-read outcomes in the log.
+
+Here is the current list of things I think I want (and can do) before a public playtesting release:
+* **Spaceship combat**
+    * **Phase 1/Phase 2 automatic initiative**
+* **Inventory tracking at the personal & spaceship level**  Drop & drop functionality to determine what is equipped, what is carried, what is on the ship, and what will you leave behind if you have to run screaming to your ship because a rampaging mechonid is on your heels.  Includes all trade good types (money, loot, freight).
+* **Multiple munitions spend** Right now spending munitions is a true/false checkbox, changing this to support spending more than one munition per attack roll is pretty feasible.
+* **Henchmen/troop/companion support** This is the big one.  There is a way to mostly fake it using multiple NPC entries (one for each body, and another for the entity as a whole) and hidden tokens, but I want to see if I can do the more elegant thing where adding the NPC to the scene spawns the correct number (Body) of tokens and everything automagically links back to the composite entity.  This is such a great feature of the Fragged Empire system, and I want to do it justice.
+* **Special FX support via Sequencer** This one will depend entirely on how easy it turns out to be to add some pew-pew on a per-weapon basis.
+* **Traits** This is a complicated topic, so see below.
+
+Depending upon productivity and outside factors, I think I can have this done in time for a playtest session or two in December.  Another round of bugfixing after playtest, and I think there could be a 1.0 release in early January.
+
+## Updates to v1
+
+Let's assume the All-Being is benevolent and the system works.  Then it's a matter of where to go from there, and how fast.  I know what I'm targeting for v2 (see below), so it's mostly a matter of what is worth doing incrementally.  Here the answer is fairly simple...
+
+### Traits
+
+There are, according to rough count, over a hundred distinct traits in Fragged Empire 2E.  Each one changes the game in some small way, and in a perfect (there is that word again) world I'd like it to be as simple as dragging & dropping the desired trait onto your character/NPC/weapon/outfit/spaceship and everything updates automagically.  I actually think this is fairly feasible!  It's just a matter of what order to march through the giant trait list in.
+
+My first inclination is to follow how things are built in game - core traits first, then variants, then modifications.  Starting with PCs, then outfits, then it's a toss-up between weapons & NPCs.  I'm going to track what traits are implemented versus pending here.
