@@ -21,7 +21,7 @@ Let's assume the All-Being is benevolent and the system works.  Then it's a matt
 
 There are, according to rough count, over a hundred distinct traits in Fragged Empire 2E.  Each one changes the game in some small way, and in a perfect (there is that word again) world I'd like it to be as simple as dragging & dropping the desired trait onto your character/NPC/weapon/outfit/spaceship and everything updates automagically.  I actually think this is fairly feasible!  It's just a matter of what order to march through the giant trait list in.
 
-My first inclination is to follow how things are built in game - core traits first, then variants, then modifications.  Starting with PCs, then outfits, then it's a toss-up between weapons & NPCs.  I'm going to track what traits are implemented versus pending here.
+My first inclination is to follow how things are built in game - core traits first, then variants, then modifications.  Starting with PCs, then outfits, then it's a toss-up between weapons & NPCs.  I'm going to track what traits are implemented versus pending [here](https://github.com/jkknorr/foundry-fe2/wiki/Traits).
 
 ## Version 2 - Technical Debt Strikes Back
 
