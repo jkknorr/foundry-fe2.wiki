@@ -28,3 +28,11 @@ My first inclination is to follow how things are built in game - core traits fir
 If you run the foundry-fe2 module with developer mode enabled, you'll see a bunch of warnings about using deprecated features.  Primarily the {{select}} Handlebar helper and the use of ApplicationV1.  The main goal with v2 of the system will be to pay down the remaining technical debt so that this system is forward compatible with Foundry v14.
 
 This one has me a little scared because I know ApplicationV2 brings a ton of changes under the hood to how Foundry works, but either it gets done or foundry-fe2 stops working in a couple of updates.  I think it's doable, but I'll have a lot of learning to do.
+
+# Update 2 - Shakedown
+
+This past weekend saw a very successful playtest of the current state of foundry-fe2, and encourages me that the first release is fast approaching.  There were a small number of genuine bugs found which I want to resolve before launch, and a longer list of improvements that became more apparent when actually running the game than just testing on my own.
+
+So the plan is once the actual bugs are handled, which I think shouldn't take too long, I will figure out how the release process works and post something that can be downloaded & used via URL.  Sometime after that will come a listing in the Foundry package catalog.  If conditions are favorable, it can be done this week.  If not, due to holiday travel it will have to wait until early January.
+
+I can't wait to put something in the hands of the Fragged Empire/Foundry community, even barebones as 1.0 will be!
